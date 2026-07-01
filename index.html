@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adarsh &amp; Amrutha — August 22</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Cinzel:wght@500;600;700&family=Petit+Formal+Script&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- progress / nav dot rail -->
+<nav class="rail" aria-label="Section navigation">
+  <a href="#hero" class="rail-dot active" data-label="Home"></a>
+  <a href="#story" class="rail-dot" data-label="Story"></a>
+  <a href="#scratch" class="rail-dot" data-label="Reveal"></a>
+  <a href="#countdown" class="rail-dot" data-label="Countdown"></a>
+  <a href="#venue" class="rail-dot" data-label="Venue"></a>
+  <a href="#events" class="rail-dot" data-label="Events"></a>
+  <a href="#rsvp" class="rail-dot" data-label="RSVP"></a>
+</nav>
+
+<!-- HERO -->
+<header id="hero" class="hero">
+  <div class="hero-photo" style="background-image:url('images/couple-hero.jpg');"></div>
+  <div class="hero-veil"></div>
+  <div class="hero-content">
+    <p class="eyebrow">Together with their families</p>
+    <h1 class="hero-names">Adarsh <span class="amp">&amp;</span> Amrutha</h1>
+    <p class="hero-date">22 . 08 . 2026</p>
+    <p class="hero-sub">are getting married</p>
+    <a href="#story" class="scroll-cue" aria-label="Scroll to story">↓</a>
+  </div>
+</header>
+
+<!-- STORY -->
+<section id="story" class="story">
+  <div class="story-photo" style="background-image:url('images/couple-story.jpg');"></div>
+  <div class="story-copy">
+    <p class="eyebrow eyebrow-dark">Our Story</p>
+    <h2>Two families, one forever</h2>
+    <p>
+      Our journey began with a simple introduction through our families.
+      What started as an arranged meeting soon grew into friendship, trust, and understanding.
+      With every conversation, our bond became stronger and more meaningful.
+      Today, we are grateful for the love that brought us together and excited to begin this beautiful new chapter as husband and wife. 🤍
+      .
+    </p>
+    <p class="signoff">— Adarsh &amp; Amrutha</p>
+  </div>
+</section>
+
+<!-- SCRATCH TO REVEAL -->
+<section id="scratch" class="scratch-section">
+  <p class="eyebrow">Save the Date</p>
+  <h2>Scratch to reveal</h2>
+  <p class="scratch-hint">Drag across the card below</p>
+  <div class="scratch-wrap">
+    <div class="scratch-reveal" style="background-image:url('images/couple-scratch.jpg');">
+      <div class="reveal-text">
+        <p class="reveal-label">We're Getting Married</p>
+        <p class="reveal-date">August 22, 2026</p>
+        <p class="reveal-place">White Pearl Convention Centre, Yelahanka</p>
+      </div>
+    </div>
+    <canvas id="scratchCanvas" class="scratch-canvas"></canvas>
+  </div>
+</section>
+
+<!-- COUNTDOWN + TIMELINE -->
+<section id="countdown" class="countdown-section">
+  <p class="eyebrow">Until We Say I Do</p>
+  <h2>The Countdown</h2>
+  <div class="countdown-grid" id="countdownGrid">
+    <div class="count-block"><span class="count-num" id="cd-days">00</span><span class="count-label">Days</span></div>
+    <div class="count-block"><span class="count-num" id="cd-hours">00</span><span class="count-label">Hours</span></div>
+    <div class="count-block"><span class="count-num" id="cd-mins">00</span><span class="count-label">Minutes</span></div>
+    <div class="count-block"><span class="count-num" id="cd-secs">00</span><span class="count-label">Seconds</span></div>
+  </div>
+
+  <div class="timeline">
+    <div class="timeline-item">
+      <span class="timeline-time">4:00 PM</span>
+      <span class="timeline-dot"></span>
+      <span class="timeline-text">Baraat &amp; Welcome</span>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-time">5:30 PM</span>
+      <span class="timeline-dot"></span>
+      <span class="timeline-text">Wedding Ceremony</span>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-time">7:30 PM</span>
+      <span class="timeline-dot"></span>
+      <span class="timeline-text">Cocktail Hour</span>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-time">8:30 PM</span>
+      <span class="timeline-dot"></span>
+      <span class="timeline-text">Dinner &amp; Reception</span>
+    </div>
+  </div>
+</section>
+
+<!-- VENUE -->
+<section id="venue" class="venue-section">
+  <p class="eyebrow">Where to Find Us</p>
+  <h2>The Venue</h2>
+  <div class="venue-grid">
+    <div class="venue-map">
+      <img src="images/venue-map.jpg" alt="Map to White Pearl Convention Centre">
+    </div>
+    <div class="venue-info">
+      <h3>White Pearl Convention Centre</h3>
+      <p>Bellahalli Main Road, Mitganahalli, Yelahanka, Bengaluru, Karnataka 560064</p>
+      <p class="venue-note">Valet parking available. Doors open at 3:30 PM.</p>
+      <a class="btn-gold" href="https://maps.app.goo.gl/yoruuNLHzYYJiBvZA" target="_blank" rel="noopener">View on Google Maps</a>
+    </div>
+  </div>
+</section>
+
+<!-- PRE-WEDDING EVENTS -->
+<section id="events" class="events-section">
+  <p class="eyebrow">Before the Big Day</p>
+  <h2>Pre-Wedding Events</h2>
+
+  <div class="accordion" id="accordion">
+
+    <div class="accordion-item">
+      <button class="accordion-head">
+        <span class="acc-title">Haldi</span>
+        <span class="acc-date">Aug 19 · Morning</span>
+        <span class="acc-plus">+</span>
+      </button>
+      <div class="accordion-body">
+        <p>A turmeric ceremony full of laughter, music, and yellow everywhere. Wear something
+        you don't mind staining — it's part of the fun.</p>
+        <p class="acc-meta">10:00 AM · Family Residence, Bengaluru</p>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <button class="accordion-head">
+        <span class="acc-title">Mehendi</span>
+        <span class="acc-date">Aug 20 · Afternoon</span>
+        <span class="acc-plus">+</span>
+      </button>
+      <div class="accordion-body">
+        <p>Intricate henna, folk songs, and a lot of catching up. Artists will be on-site for
+        guests who'd like a design too.</p>
+        <p class="acc-meta">2:00 PM · White Pearl Convention Centre Lawn</p>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <button class="accordion-head">
+        <span class="acc-title">Sangeet</span>
+        <span class="acc-date">Aug 20 · Evening</span>
+        <span class="acc-plus">+</span>
+      </button>
+      <div class="accordion-body">
+        <p>An evening of choreographed surprises, open dance floors, and a live band. Come
+        ready to move.</p>
+        <p class="acc-meta">7:00 PM · White Pearl Convention Centre Banquet Hall</p>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <button class="accordion-head">
+        <span class="acc-title">Carnival Night</span>
+        <span class="acc-date">Aug 21 · Evening</span>
+        <span class="acc-plus">+</span>
+      </button>
+      <div class="accordion-body">
+        <p>A carnival-themed welcome party — food stalls, games, a photo booth, and a live
+        caricature artist. Come in your most colourful outfit and win us a prize at the ring toss.</p>
+        <p class="acc-meta">6:30 PM · The Courtyard, White Pearl Convention Centre</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- GIFTS -->
+<section class="gifts-section">
+  <p class="eyebrow">Gifts</p>
+  <h2>Your Presence is Present Enough</h2>
+  <p class="gifts-copy">
+    If you'd still like to celebrate with a gift, a small contribution toward our
+    honeymoon fund would mean the world. Details will be shared at the reception desk.
+  </p>
+</section>
+
+<!-- RSVP -->
+<section id="rsvp" class="rsvp-section">
+  <p class="eyebrow">Kindly Respond</p>
+  <h2>RSVP</h2>
+  <form id="rsvpForm" class="rsvp-form">
+    <label>
+      Full Name
+      <input type="text" name="name" required placeholder="Your name">
+    </label>
+    <label>
+      Email
+      <input type="email" name="email" required placeholder="you@example.com">
+    </label>
+    <fieldset class="attend-fieldset">
+      <legend>Will you attend?</legend>
+      <label class="radio-label"><input type="radio" name="attending" value="yes" checked> Joyfully accept</label>
+      <label class="radio-label"><input type="radio" name="attending" value="no"> Regretfully decline</label>
+    </fieldset>
+    <label>
+      Message for the couple
+      <textarea name="message" rows="3" placeholder="Leave a note (optional)"></textarea>
+    </label>
+    <button type="submit" class="btn-gold btn-submit">Send RSVP</button>
+  </form>
+  <div id="rsvpThanks" class="rsvp-thanks hidden">
+    <p>Thank you! Your RSVP has been recorded.</p>
+  </div>
+</section>
+
+<footer class="footer">
+  <p class="footer-names">Adarsh &amp; Amrutha</p>
+  <p class="footer-date">22 August 2026 · Bengaluru</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
